@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Sudoku\obj\Debug\net10.0-windows\Jogo de Sudoku.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Sudoku\obj\Debug\net10.0-windows\Jogo de Sudoku.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Sudoku\obj\Debug\net10.0-windows\Jogo de Sudoku.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Sudoku\obj\Debug\net10.0-windows\Jogo de Sudoku.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Sudoku\bin\Debug\net10.0-windows\Jogo de Sudoku.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Sudoku\bin\Debug\net10.0-windows\Jogo de Sudoku.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Sudoku\bin\Debug\net10.0-windows\Jogo de Sudoku.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Sudoku\bin\Debug\net10.0-windows\Jogo de Sudoku.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Sudoku\bin\Debug\net10.0-windows\Jogo de Sudoku.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Sudoku\obj\Debug\net10.0-windows\Jogo de Sudoku.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Sudoku\obj\Debug\net10.0-windows\refint\Jogo de Sudoku.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Sudoku\obj\Debug\net10.0-windows\Jogo de Sudoku.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Sudoku\obj\Debug\net10.0-windows\Jogo de Sudoku.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Jogo de Sudoku\obj\Debug\net10.0-windows\ref\Jogo de Sudoku.dll
